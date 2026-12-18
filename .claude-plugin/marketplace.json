@@ -1,0 +1,12 @@
+{
+  "name": "runkeg",
+  "description": "Keg Cloud tools for project workspaces, tests and private previews.",
+  "owner": { "name": "Rahul Trikha" },
+  "plugins": [
+    {
+      "name": "keg-cloud",
+      "source": "./",
+      "description": "Run tests and open private previews in a Keg Cloud workspace."
+    }
+  ]
+}

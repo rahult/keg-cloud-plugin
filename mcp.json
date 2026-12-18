@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "keg-cloud": {
+      "url": "https://mcp.runkeg.com/mcp"
+    }
+  }
+}

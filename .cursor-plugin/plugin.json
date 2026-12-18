@@ -1,0 +1,22 @@
+{
+  "name": "keg-cloud",
+  "displayName": "Keg Cloud",
+  "version": "1.2.2",
+  "description": "Start with a Git repository or a blank workspace. Test your app on Keg Cloud and open a private preview.",
+  "author": {
+    "name": "Rahul Trikha"
+  },
+  "homepage": "https://cloud.runkeg.com/connect",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "keg",
+    "cloud",
+    "development",
+    "testing",
+    "previews"
+  ],
+  "logo": "assets/keg.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "repository": "https://github.com/rahult/keg-cloud-plugin"
+}
