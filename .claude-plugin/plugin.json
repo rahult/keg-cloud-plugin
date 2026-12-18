@@ -1,8 +1,8 @@
 {
   "name": "keg-cloud",
   "displayName": "Keg Cloud",
-  "version": "1.2.2",
-  "description": "Start with a Git repository or a blank workspace. Test your app on Keg Cloud and open a private preview.",
+  "version": "1.2.3",
+  "description": "Test code and preview apps on Keg Cloud. Tools can send code, publish releases, change preview access and delete workspace data.",
   "author": {
     "name": "Rahul Trikha"
   },
@@ -17,5 +17,7 @@
     "previews"
   ],
   "repository": "https://github.com/rahult/keg-cloud-plugin",
-  "privacyPolicyUrl": "https://mcp.runkeg.com/privacy"
+  "privacyPolicyUrl": "https://mcp.runkeg.com/privacy",
+  "documentationUrl": "https://mcp.runkeg.com/tools",
+  "supportUrl": "https://github.com/rahult/keg-cloud-plugin#privacy-and-support"
 }

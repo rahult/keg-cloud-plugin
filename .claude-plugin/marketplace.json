@@ -1,12 +1,14 @@
 {
   "name": "runkeg",
   "description": "Keg Cloud tools for project workspaces, tests and private previews.",
-  "owner": { "name": "Rahul Trikha" },
+  "owner": {
+    "name": "Rahul Trikha"
+  },
   "plugins": [
     {
       "name": "keg-cloud",
       "source": "./",
-      "description": "Run tests and open private previews in a Keg Cloud workspace."
+      "description": "Test code and preview apps on Keg Cloud. Tools can send code, publish releases, change preview access and delete workspace data."
     }
   ]
 }
