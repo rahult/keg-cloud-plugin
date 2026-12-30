@@ -1,6 +1,6 @@
 # Keg Cloud
 
-Run a project's tests in a Linux workspace and open a private preview of the app. The plugin works with Claude and Cursor. It connects to a machine you already have through your Keg account.
+Build an app from an idea, run a project's tests in a Linux workspace and open a private preview of the app. The plugin works with Claude and Cursor. It connects to a machine you already have through your Keg account.
 
 ## What Keg Cloud can do on your behalf
 
@@ -28,11 +28,12 @@ There are no payment or subscription tools. The plugin cannot pay for a plan or 
 
 ## Try a project
 
+- “Keg build me a tip calculator I can try on my phone.”
 - “Use my existing checkout workspace on Keg Cloud. Run its tests and explain the first failure. Leave the code unchanged.”
 - “Start the app in checkout and open a private preview. Check that the home page responds.”
 - “Clone this public Git repository into a new Keg Cloud workspace and tell me what test commands the project provides.” Include the repository's HTTPS URL.
 
-The **connect-keg** skill checks machine access. **test-and-preview** follows a test run to completion and verifies the preview when you request one. A workspace is a project folder and its runtime on the selected machine. The plugin does not sync your editor's local files automatically.
+The **connect-keg** skill checks machine access. **build-with-keg** writes, tests, previews and releases an app in the chat. **test-and-preview** follows a test run to completion and verifies the preview when you request one. The plugin has the same version as Keg. A workspace is a project folder and its runtime on the selected machine. The plugin does not sync your editor's local files automatically.
 
 ## Access and troubleshooting
 
