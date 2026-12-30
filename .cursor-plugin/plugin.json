@@ -1,7 +1,7 @@
 {
   "name": "keg-cloud",
   "displayName": "Keg Cloud",
-  "version": "1.2.3",
+  "version": "0.15.49",
   "description": "Test code and preview apps on Keg Cloud. Tools can send code, publish releases, change preview access and delete workspace data.",
   "author": {
     "name": "Rahul Trikha"
